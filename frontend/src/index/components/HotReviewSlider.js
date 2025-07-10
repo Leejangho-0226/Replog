@@ -27,7 +27,7 @@ const HotReviewSlider = () => {
             });
     }, []);
 
-    // ✅ 3개씩 묶기
+    //  3개씩 묶기
     const groupedReviews = useMemo(() => {
         const result = [];
         for (let i = 0; i < reviews.length; i += 3) {
@@ -36,7 +36,7 @@ const HotReviewSlider = () => {
         return result;
     }, [reviews]);
 
-    // ✅ 자동 슬라이드 (4초 간격)
+    //  자동 슬라이드 (4초 간격)
     useEffect(() => {
         if (groupedReviews.length === 0) return;
         const interval = setInterval(() => {
